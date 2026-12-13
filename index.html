@@ -8,7 +8,7 @@
   <meta name="theme-color" content="#050507" />
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;600;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
   <style>
     *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
@@ -20,8 +20,8 @@
       --line:    rgba(255,255,255,0.14);
       --purple:  #9147ff;
       --aqua:    #19e6c8;
-      --display: 'Unbounded', system-ui, sans-serif;
-      --mono:    'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+      --display: 'Outfit', system-ui, sans-serif;
+      --mono:    'Manrope', system-ui, sans-serif;
       --side:    clamp(20px, 3vw, 44px);
     }
 
@@ -71,7 +71,7 @@
       width: 40px; height: 40px; border-radius: 50%;
       background: #111116; border: 1px solid var(--line);
       display: flex; align-items: center; justify-content: center;
-      font-family: var(--display); font-weight: 800; font-size: 15px;
+      font-family: var(--display); font-weight: 600; font-size: 16px;
     }
     .brand-avatar img { width: 100%; height: 100%; border-radius: 50%; object-fit: cover; }
     .status-dot {
@@ -82,7 +82,7 @@
     .status-dot.online  { background: #3ba55d; }
     .status-dot.idle    { background: #faa61a; }
     .status-dot.dnd     { background: #ed4245; }
-    .brand-name { font-size: 12px; font-weight: 700; letter-spacing: .18em; text-transform: uppercase; }
+    .brand-name { font-family: var(--display); font-size: 14px; font-weight: 500; letter-spacing: .14em; text-transform: uppercase; }
 
     .clock { font-size: 11px; color: var(--muted); letter-spacing: .12em; font-variant-numeric: tabular-nums; }
 
@@ -168,9 +168,9 @@
       will-change: transform;
     }
     .hero-name {
-      font-family: var(--display); font-weight: 800;
-      font-size: clamp(3rem, 13vw, 13rem);
-      line-height: .9; letter-spacing: -.04em;
+      font-family: var(--display); font-weight: 600;
+      font-size: clamp(3.4rem, 14vw, 14rem);
+      line-height: .9; letter-spacing: -.035em;
       display: flex; overflow: hidden; padding-bottom: .06em;
     }
     .hero-name span {
@@ -246,11 +246,11 @@
     .link:hover::before { transform: scaleX(1); }
     .link-icon { width: 18px; text-align: center; font-size: 15px; color: var(--muted); transition: color .3s, transform .4s; }
     .link-name {
-      font-family: var(--display); font-weight: 600;
-      font-size: clamp(1.1rem, 1.9vw, 1.8rem); letter-spacing: -.02em;
+      font-family: var(--display); font-weight: 400;
+      font-size: clamp(1.3rem, 2.2vw, 2.1rem); letter-spacing: -.01em;
       transition: transform .4s cubic-bezier(.2,.8,.2,1);
     }
-    .link-handle { font-size: 11px; color: var(--muted); margin-left: auto; letter-spacing: .05em; transition: opacity .3s; }
+    .link-handle { font-size: 12.5px; color: var(--muted); margin-left: auto; letter-spacing: .05em; transition: opacity .3s; }
     .link-arrow {
       font-size: 14px; transform: rotate(0deg);
       transition: transform .4s cubic-bezier(.2,.8,.2,1);
@@ -275,10 +275,10 @@
     .now-text { flex: 1; min-width: 0; }
     .now-label { font-size: 10px; letter-spacing: .22em; text-transform: uppercase; color: var(--muted); display: flex; align-items: center; gap: 8px; }
     .now-title {
-      font-family: var(--display); font-weight: 600; font-size: 15px; margin-top: 6px;
+      font-family: var(--display); font-weight: 500; font-size: 17px; margin-top: 4px;
       white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
     }
-    .now-detail { font-size: 11px; color: var(--muted); margin-top: 4px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .now-detail { font-size: 12.5px; color: var(--muted); margin-top: 4px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
     .progress { height: 2px; background: var(--line); margin-top: 10px; overflow: hidden; }
     .progress div { height: 100%; width: 0; background: var(--aqua); transition: width 1s linear; }
     .times { display: flex; justify-content: space-between; font-size: 10px; color: var(--muted); margin-top: 6px; font-variant-numeric: tabular-nums; }
@@ -320,7 +320,7 @@
     }
     .yt-meta { position: absolute; left: 0; right: 0; bottom: 0; z-index: 2; padding: clamp(16px, 2.5vw, 32px); }
     .yt-date { font-size: 10px; letter-spacing: .22em; text-transform: uppercase; color: var(--muted); }
-    .yt-title { font-family: var(--display); font-weight: 600; font-size: clamp(1rem, 2vw, 1.7rem); letter-spacing: -.02em; margin-top: 8px; line-height: 1.2; }
+    .yt-title { font-family: var(--display); font-weight: 500; font-size: clamp(1rem, 2vw, 1.7rem); letter-spacing: -.02em; margin-top: 8px; line-height: 1.2; }
     .yt-facade:hover img { transform: scale(1.04); opacity: 1; }
     .yt-facade:hover .yt-play { transform: translate(-50%, -50%) scale(1.1); background: rgba(145,71,255,.35); }
 
@@ -341,8 +341,8 @@
     .spec:hover::after { transform: scaleX(1); }
     .spec-label { font-size: 10px; letter-spacing: .22em; text-transform: uppercase; color: var(--muted); display: flex; align-items: center; gap: 8px; }
     .spec-label i { width: 14px; text-align: center; }
-    .spec-value { font-family: var(--display); font-weight: 600; font-size: clamp(.95rem, 1.25vw, 1.2rem); letter-spacing: -.01em; margin-top: 10px; line-height: 1.25; }
-    .spec-note { font-size: 11px; color: var(--muted); margin-top: 6px; }
+    .spec-value { font-family: var(--display); font-weight: 400; font-size: clamp(1.05rem, 1.4vw, 1.35rem); letter-spacing: 0; margin-top: 10px; line-height: 1.25; }
+    .spec-note { font-size: 12.5px; color: var(--muted); margin-top: 6px; }
 
     /* footer */
     .footer {
